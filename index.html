@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+		<link rel="stylesheet" href="/css/main.css?v={11}" />
+		<script src="https://rawgit.com/nleoutsa/auto-follow-aframe/master/dist/aframe-master.js"></script>
+		<link rel="shortcut icon" href="/favicon.ico?v={2}" />
+		<title>Improved/More Biomes | Wiki</title>	
+    </head>
+    <body onload="document.body.style.opacity='1'">
+					<br><br><br><br><br><br><br><br><br>
+				<video autoplay muted loop id="video">
+					<source src="/video/morebiomes.mp4" type="video/mp4">
+        </video>
+					<br><br><br>
+		
+				<br>
+
+				<div class="overlay">
+				<p><a href="/pages/preset.html">World Presets</a> </p>
+				<p><a href="/pages/biomes.html">Biomes List</a></p>
+			  </div>
+      <script>
+			var mousewheelevt1 = (/Firefox/i.test(navigator.userAgent)) ? "DOMMouseScroll" : "mousewheel" ;
+
+			$('.carousel-inner').bind(mousewheelevt1, function(e){
+
+        var evt = window.event || e ;
+        evt = evt.originalEvent ? evt.originalEvent : evt;
+        var delta = evt.detail ? evt.detail*(-40) : evt.wheelDelta;
+
+     if(delta < 0)
+        {
+            var nav = document.getElementById('nav');
+    nav.style.position = 'fixed';
+    nav.style.top = '0px';
+
+
+        }
+
+		});			
+			</script>
+	</body>
+</html>
